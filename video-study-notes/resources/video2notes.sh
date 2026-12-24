@@ -10,7 +10,9 @@
 #   3. Fill any stretch longer than MAX_GAP seconds without a capture with evenly spaced ones.
 #
 # Requirements: ffmpeg, ffprobe, whisper-cli (brew install ffmpeg whisper-cpp)
-# example usage: ./video2notes.sh -m ./sample-model-small.bin -l es "quimica.mp4"
+# example usage: ./video2notes.sh -m ./ggml-small.bin -l es "quimica.mp4"
+# where "ggml-small.bin" is the model that can be found here:
+# https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-small.bin
 
 set -euo pipefail
 
